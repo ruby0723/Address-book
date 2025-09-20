@@ -1,0 +1,87 @@
+
+
+body {
+    background-image: url('D:\Ruby\project\address_book\front\src\images\photo-1432821596592-e2c18b78144f.jpeg');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    width:100% ;
+    height:600px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .home-container {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+  }
+  
+  h1 {
+    margin: 0;
+  }
+  
+  .navbar {
+    margin: 20px 0;
+  }
+  
+  .navbar a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .navbar a:hover {
+    background-color: #be781d;
+  }
+  
+  .total-users {
+    margin-top: 20px;
+  }
+
+  .navbar {
+    margin: 50px 20px;
+    position: relative;
+}
+
+.profile-dropdown {
+    position: relative;
+}
+
+.profile-dropdown .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+    left: 100%;
+    top: 0;
+}
+
+.profile-dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    margin: 0;
+}
+
+.dropdown-content a:hover {
+    background-color: #be781d;
+}
+
+  
